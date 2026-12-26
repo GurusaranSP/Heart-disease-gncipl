@@ -1,4 +1,4 @@
-# ❤️ Heart Disease Data Analysis
+#  Heart Disease Data Analysis
 
 ### GNCIPL AI/ML Internship | Week 1 Project
 
